@@ -1,0 +1,214 @@
+[
+  {
+    "name": "Facebook",
+    "icon": "assets/platform-icons/facebook.svg"
+  },
+  {
+    "name": "TikTok",
+    "icon": "assets/platform-icons/tiktok.svg"
+  },
+  {
+    "name": "Instagram",
+    "icon": "assets/platform-icons/instagram.svg"
+  },
+  {
+    "name": "YouTube",
+    "icon": "assets/platform-icons/youtube.svg"
+  },
+  {
+    "name": "Twitter (X)",
+    "icon": "assets/platform-icons/twitter.svg"
+  },
+  {
+    "name": "Telegram",
+    "icon": "assets/platform-icons/telegram.svg"
+  },
+  {
+    "name": "Spotify",
+    "icon": "assets/platform-icons/spotify.svg"
+  },
+  {
+    "name": "Audiomack",
+    "icon": "assets/platform-icons/audiomack.svg"
+  },
+  {
+    "name": "SoundCloud",
+    "icon": "assets/platform-icons/soundcloud.svg"
+  },
+  {
+    "name": "Apple Music",
+    "icon": "assets/platform-icons/apple-music.svg"
+  },
+  {
+    "name": "Boomplay",
+    "icon": "assets/platform-icons/boomplay.svg"
+  },
+  {
+    "name": "Deezer",
+    "icon": "assets/platform-icons/deezer.svg"
+  },
+  {
+    "name": "Tidal",
+    "icon": "assets/platform-icons/tidal.svg"
+  },
+  {
+    "name": "WhatsApp",
+    "icon": "assets/platform-icons/whatsapp.svg"
+  },
+  {
+    "name": "LinkedIn",
+    "icon": "assets/platform-icons/linkedin.svg"
+  },
+  {
+    "name": "Threads",
+    "icon": "assets/platform-icons/threads.svg"
+  },
+  {
+    "name": "Kwai",
+    "icon": "assets/platform-icons/kwai.svg"
+  },
+  {
+    "name": "Shopee",
+    "icon": "assets/platform-icons/shopee.svg"
+  },
+  {
+    "name": "Website Traffic",
+    "icon": "assets/platform-icons/website.svg"
+  },
+  {
+    "name": "SEO & Backlinks",
+    "icon": "assets/platform-icons/seo.svg"
+  },
+  {
+    "name": "Mobile App Installs",
+    "icon": "assets/platform-icons/mobile-app.svg"
+  },
+  {
+    "name": "Clubhouse",
+    "icon": "assets/platform-icons/clubhouse.svg"
+  },
+  {
+    "name": "CoinMarketCap",
+    "icon": "assets/platform-icons/coinmarketcap.svg"
+  },
+  {
+    "name": "Coub",
+    "icon": "assets/platform-icons/coub.svg"
+  },
+  {
+    "name": "DatPiff",
+    "icon": "assets/platform-icons/datpiff.svg"
+  },
+  {
+    "name": "Discord",
+    "icon": "assets/platform-icons/discord.svg"
+  },
+  {
+    "name": "Dribbble",
+    "icon": "assets/platform-icons/dribbble.svg"
+  },
+  {
+    "name": "Google Knowledge Panel",
+    "icon": "assets/platform-icons/google-knowledge-panel.svg"
+  },
+  {
+    "name": "Kick",
+    "icon": "assets/platform-icons/kick.svg"
+  },
+  {
+    "name": "Lemon8",
+    "icon": "assets/platform-icons/lemon8.svg"
+  },
+  {
+    "name": "Likee",
+    "icon": "assets/platform-icons/likee.svg"
+  },
+  {
+    "name": "Line Voom",
+    "icon": "assets/platform-icons/line.svg"
+  },
+  {
+    "name": "Medium",
+    "icon": "assets/platform-icons/medium.svg"
+  },
+  {
+    "name": "Mixcloud",
+    "icon": "assets/platform-icons/mixcloud.svg"
+  },
+  {
+    "name": "OK.ru",
+    "icon": "assets/platform-icons/ok-ru.svg"
+  },
+  {
+    "name": "Pinterest",
+    "icon": "assets/platform-icons/pinterest.svg"
+  },
+  {
+    "name": "Podcast",
+    "icon": "assets/platform-icons/podcast.svg"
+  },
+  {
+    "name": "Quora",
+    "icon": "assets/platform-icons/quora.svg"
+  },
+  {
+    "name": "Reddit",
+    "icon": "assets/platform-icons/reddit.svg"
+  },
+  {
+    "name": "Reporting Services",
+    "icon": "assets/platform-icons/reporting.svg"
+  },
+  {
+    "name": "ReverbNation",
+    "icon": "assets/platform-icons/reverbnation.svg"
+  },
+  {
+    "name": "Rumble",
+    "icon": "assets/platform-icons/rumble.svg"
+  },
+  {
+    "name": "Rutube",
+    "icon": "assets/platform-icons/rutube.svg"
+  },
+  {
+    "name": "Shazam",
+    "icon": "assets/platform-icons/shazam.svg"
+  },
+  {
+    "name": "Snapchat",
+    "icon": "assets/platform-icons/snapchat.svg"
+  },
+  {
+    "name": "Spinnin Records Talent Pool",
+    "icon": "assets/platform-icons/spinnin-records.svg"
+  },
+  {
+    "name": "Trovo",
+    "icon": "assets/platform-icons/trovo.svg"
+  },
+  {
+    "name": "Tumblr",
+    "icon": "assets/platform-icons/tumblr.svg"
+  },
+  {
+    "name": "Twitch",
+    "icon": "assets/platform-icons/twitch.svg"
+  },
+  {
+    "name": "Vimeo",
+    "icon": "assets/platform-icons/vimeo.svg"
+  },
+  {
+    "name": "VK",
+    "icon": "assets/platform-icons/vk.svg"
+  },
+  {
+    "name": "Xiaohongshu / RedNote",
+    "icon": "assets/platform-icons/xiaohongshu.svg"
+  },
+  {
+    "name": "Yandex Zen",
+    "icon": "assets/platform-icons/yandex-zen.svg"
+  }
+]

@@ -1,0 +1,23 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="base" x1="42" y1="35" x2="161" y2="161" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9FBE8"/>
+      <stop offset="0.48" stop-color="#42D878"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="side" x1="97" y1="91" x2="154" y2="152" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#078A52"/>
+      <stop offset="1" stop-color="#064E3B"/>
+    </linearGradient>
+    <filter id="shadow" x="23" y="24" width="158" height="157" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="8" dy="13" stdDeviation="12" flood-color="#047857" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <ellipse cx="100" cy="160" rx="52" ry="13" fill="#064E3B" fill-opacity="0.12"/>
+  <g filter="url(#shadow)">
+    <circle cx="93" cy="88" r="64" fill="url(#base)"/>
+    <path d="M119 71H105V57C105 51.4772 100.523 47 95 47H80C74.4772 47 70 51.4772 70 57V71H56C50.4772 71 46 75.4772 46 81V96C46 101.523 50.4772 106 56 106H70V120C70 125.523 74.4772 130 80 130H95C100.523 130 105 125.523 105 120V106H119C124.523 106 129 101.523 129 96V81C129 75.4772 124.523 71 119 71Z" fill="white" fill-opacity="0.92"/>
+    <path d="M135 82L129 96C126.6 101.6 123.2 106 117 106H105V120C105 126.1 100.8 130 95 130L111 140C116.7 143.5 124 139.4 124 132.7V119H137.7C143.2 119 147.6 115.6 149.8 110.6L156 96.1C158.7 89.8 153.9 82 147 82H135Z" fill="url(#side)" fill-opacity="0.88"/>
+    <path d="M74 55C78 51 90 51 98 54" stroke="white" stroke-opacity="0.7" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>
